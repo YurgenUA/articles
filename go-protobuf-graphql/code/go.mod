@@ -4,7 +4,7 @@ go 1.25.0
 
 require (
 	github.com/graphql-go/graphql v0.8.1
-	github.com/grpc-ecosystem/grpc-gateway/v2 v2.16.0
+	github.com/grpc-ecosystem/grpc-gateway/v2 v2.29.0
 	github.com/pkg/errors v0.9.1
 	github.com/spf13/viper v1.16.0
 	github.com/ysugimoto/grpc-graphql-gateway v0.22.0
