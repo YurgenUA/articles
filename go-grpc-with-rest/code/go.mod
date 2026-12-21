@@ -3,7 +3,7 @@ module github.com/yurgenua/golang-crud-rest-api
 go 1.25.0
 
 require (
-	github.com/grpc-ecosystem/grpc-gateway/v2 v2.15.2
+	github.com/grpc-ecosystem/grpc-gateway/v2 v2.29.0
 	github.com/spf13/viper v1.15.0
 	google.golang.org/genproto v0.0.0-20230223222841-637eb2293923
 	google.golang.org/grpc v1.83.1
